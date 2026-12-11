@@ -1,0 +1,251 @@
+Student_ID, Name               , Age, Gender, Course             , Marks, Attendance, City
+STU001    , Vyanktesh Dubukwade,  18, Male  , Bca                ,  77.6,       80.5, Nanded
+STU002    , Prasad Mirkute     ,  23, Male  , Btech In Production,  79.8,       98.6, Pune
+STU003    , Ritesh kalyankar   ,  18, Female, Bca                ,  66.7,       79.4, Aurangabad
+STU004    , Ayaan Reddy        ,  22, Female, B.Sc               ,  92.1,       90.4, Aurangabad
+STU005    , Sneha Naik         ,  21, Female, B.Com              ,  63.4,       88.0, Thane
+STU006    , Krishna Sharma     ,  24, Female, B.Com              ,  63.5,       76.9, Nagpur
+STU007    , Krishna Kulkarni   ,  19, Male  , Bca                ,  73.4,       61.0, Pune
+STU008    , Aadhya Jadhav      ,  20, Male  , B.Sc               ,  45.9,       75.8, Latur
+STU009    , Karan Patil        ,  23, Male  , B.Sc               ,  55.8,       85.5, Pune
+STU010    , Siddharth Chavan   ,  18, Other , Bba                ,  57.3,       66.5, Thane
+STU011    , Tanvi Gupta        ,  22, Female, Bca                ,  90.5,       79.5, Nanded
+STU012    , Amit More          ,  24, Male  , Bca                ,  70.9,       66.3, Aurangabad
+STU013    , Om Jadhav          ,  21, Male  , B.Com              ,  62.4,       83.2, Nagpur
+STU014    , Sai Gupta          ,  20, Female, Bba                ,  53.9,       86.1, Pune
+STU015    , Priya Pawar        ,  22, Other , Bcs                ,  61.6,       78.8, Mumbai
+STU016    , Ira Chavan         ,  20, Other , B.Sc               ,  61.6,      100.0, Aurangabad
+STU017    , Amit Verma         ,  24, Female, Bcs                ,  69.8,       70.4, Nanded
+STU018    , Karan Verma        ,  21, Male  , Bca                ,  81.5,       68.6, Aurangabad
+STU019    , Siddharth Verma    ,  19, Other , B.Com              ,  72.9,       60.4, Nashik
+STU020    , Tanvi Khan         ,  19, Male  , Bcs                ,  51.4,       84.2, Aurangabad
+STU021    , Rohan Naik         ,  22, Male  , B.Sc               ,  80.3,       83.9, Nashik
+STU022    , Tanvi Chavan       ,  20, Female, Bcs                ,  68.4,       78.7, Kolhapur
+STU023    , Myra Deshmukh      ,  24, Female, Bca                ,  49.3,       74.1, Mumbai
+STU024    , Rahul Pawar        ,  21, Other , B.Com              ,  63.6,       93.6, Thane
+STU025    , Aditya Chavan      ,  21, Other , B.Com              ,  74.8,       81.6, Kolhapur
+STU026    , Krishna Naik       ,  21, Female, Bca                ,  74.5,       77.8, Kolhapur
+STU027    , Neha Joshi         ,  24, Other , Bba                ,  60.5,       88.7, Pune
+STU028    , Ishaan Mane        ,  19, Male  , Bca                ,  84.4,       92.2, Latur
+STU029    , Sara Pawar         ,  22, Female, Bba                ,  58.3,       78.6, Kolhapur
+STU030    , Priya Shinde       ,  21, Male  , Bcs                ,  74.6,       92.7, Kolhapur
+STU031    , Neha Reddy         ,  18, Other , Bba                ,  63.3,       80.0, Solapur
+STU032    , Aarav Jadhav       ,  20, Male  , Bcs                ,  54.5,       68.8, Nanded
+STU033    , Ayaan Deshmukh     ,  18, Other , B.Com              ,  81.4,       96.9, Pune
+STU034    , Neha Naik          ,  24, Female, Bcs                ,  69.0,       93.0, Solapur
+STU035    , Anika Pawar        ,  20, Other , B.Sc               ,  75.1,       74.9, Nashik
+STU036    , Reyansh Naik       ,  24, Other , Bcs                ,  75.1,       98.9, Latur
+STU037    , Aadhya Gupta       ,  21, Other , B.Com              ,  69.5,       99.2, Pune
+STU038    , Ayaan More         ,  18, Male  , Bca                ,  33.3,       91.0, Thane
+STU039    , Anika More         ,  22, Female, Bca                ,  71.2,       78.7, Pune
+STU040    , Sneha Patil        ,  19, Female, Bca                ,  71.3,       81.6, Nagpur
+STU041    , Aditya Reddy       ,  19, Male  , B.Com              ,  66.9,       85.9, Aurangabad
+STU042    , Anika Kulkarni     ,  23, Other , B.Sc               ,  90.7,       76.3, Solapur
+STU043    , Ayaan Singh        ,  24, Male  , Bcs                ,  58.7,       76.5, Pune
+STU044    , Vihaan Mane        ,  20, Male  , B.Com              ,  82.8,       85.6, Solapur
+STU045    , Om Patil           ,  23, Other , Bca                ,  62.6,       87.6, Nanded
+STU046    , Aadhya Verma       ,  24, Female, Bcs                ,  71.4,       92.7, Aurangabad
+STU047    , Reyansh Naik       ,  21, Female, B.Com              ,  60.2,       78.4, Mumbai
+STU048    , Krishna Khan       ,  19, Female, B.Com              ,  64.5,       65.9, Kolhapur
+STU049    , Vihaan Patil       ,  23, Other , Bca                ,  74.1,       84.9, Pune
+STU050    , Siddharth More     ,  19, Male  , B.Com              ,  70.1,       79.4, Solapur
+STU051    , Reyansh Chavan     ,  18, Female, B.Com              ,  50.2,       77.4, Nanded
+STU052    , Aadhya Joshi       ,  24, Male  , Bba                ,  65.2,       73.2, Nashik
+STU053    , Sneha Naik         ,  23, Other , B.Com              ,  67.7,       86.4, Mumbai
+STU054    , Reyansh Kadam      ,  19, Female, B.Sc               ,  96.4,       83.9, Kolhapur
+STU055    , Vivaan Verma       ,  18, Female, B.Sc               ,  73.6,       81.2, Solapur
+STU056    , Sara Reddy         ,  19, Female, B.Sc               ,  70.3,       81.7, Pune
+STU057    , Om Pawar           ,  18, Other , Bca                ,  70.8,      100.0, Aurangabad
+STU058    , Aadhya Jadhav      ,  22, Female, B.Sc               ,  67.3,       85.3, Thane
+STU059    , Vivaan Deshmukh    ,  21, Other , B.Sc               ,  70.3,       69.1, Thane
+STU060    , Sara Verma         ,  20, Female, Bba                ,  86.0,       90.3, Aurangabad
+STU061    , Krishna Chavan     ,  19, Other , Bba                ,  81.1,       72.0, Solapur
+STU062    , Ananya Deshmukh    ,  18, Male  , B.Sc               ,  89.6,       66.6, Thane
+STU063    , Vihaan Deshmukh    ,  22, Female, B.Sc               ,  78.2,      100.0, Latur
+STU064    , Arjun Gupta        ,  18, Female, Bba                ,  56.1,       75.8, Latur
+STU065    , Sai Khan           ,  24, Other , Bba                ,  71.4,       76.5, Thane
+STU066    , Karan Reddy        ,  18, Other , B.Sc               ,  48.3,       81.6, Latur
+STU067    , Siddharth Jadhav   ,  19, Male  , Bca                ,  55.1,       87.2, Pune
+STU068    , Rohan Naik         ,  19, Male  , Bba                ,  57.1,       99.0, Thane
+STU069    , Reyansh Verma      ,  19, Other , Bba                ,  59.0,       78.5, Kolhapur
+STU070    , Myra Joshi         ,  24, Female, Bca                ,  81.4,       68.5, Nashik
+STU071    , Pooja Joshi        ,  18, Female, Bba                ,  73.2,       96.4, Mumbai
+STU072    , Rahul Joshi        ,  19, Other , B.Com              ,  47.5,       84.0, Kolhapur
+STU073    , Sneha Mane         ,  22, Female, Bca                ,  73.6,       90.6, Pune
+STU074    , Tanvi Kulkarni     ,  22, Female, Bba                ,  52.7,       67.5, Thane
+STU075    , Anika Kulkarni     ,  21, Female, Bca                ,  77.3,       85.3, Latur
+STU076    , Diya Patil         ,  20, Female, Bcs                ,  73.5,       85.8, Pune
+STU077    , Diya Naik          ,  24, Male  , B.Sc               ,  60.5,       84.6, Mumbai
+STU078    , Siddharth More     ,  24, Female, Bcs                ,  74.1,       74.1, Nashik
+STU079    , Aarav Pawar        ,  23, Male  , B.Com              ,  96.1,       87.2, Aurangabad
+STU080    , Krishna Pawar      ,  24, Other , Bca                ,  53.3,       89.2, Nashik
+STU081    , Om Patil           ,  24, Male  , Bcs                ,  56.4,       81.6, Aurangabad
+STU082    , Pooja Khan         ,  20, Male  , Bcs                ,  86.2,       73.0, Aurangabad
+STU083    , Aarav Shinde       ,  21, Male  , Bba                ,  83.5,       86.5, Pune
+STU084    , Neha Joshi         ,  20, Other , B.Sc               ,  81.5,      100.0, Nashik
+STU085    , Amit Naik          ,  20, Female, Bca                ,  66.6,       73.7, Latur
+STU086    , Sai Joshi          ,  18, Female, B.Sc               ,  57.5,       73.0, Nashik
+STU087    , Diya Verma         ,  21, Other , B.Sc               ,  70.3,       85.8, Pune
+STU088    , Aadhya Shinde      ,  20, Female, B.Com              ,  73.9,       91.1, Nanded
+STU089    , Sara Naik          ,  23, Other , Bcs                ,  70.2,       98.0, Nagpur
+STU090    , Saanvi Deshmukh    ,  23, Male  , B.Sc               ,  66.3,      100.0, Nagpur
+STU091    , Amit Jadhav        ,  23, Male  , B.Sc               ,  78.8,       72.6, Latur
+STU092    , Amit Mane          ,  20, Male  , Bba                ,  55.0,       87.3, Kolhapur
+STU093    , Arjun Shinde       ,  21, Other , B.Com              ,  66.9,       89.9, Mumbai
+STU094    , Priya Kadam        ,  21, Other , Bca                ,  76.6,       81.2, Latur
+STU095    , Ishaan Shinde      ,  21, Other , B.Sc               ,  58.1,       65.3, Nagpur
+STU096    , Ira Khan           ,  21, Other , Bcs                ,  63.7,       81.6, Kolhapur
+STU097    , Myra Pawar         ,  23, Female, Bba                ,  73.0,       68.3, Kolhapur
+STU098    , Amit Verma         ,  18, Female, Bba                ,  72.4,       86.2, Aurangabad
+STU099    , Karan Shinde       ,  19, Female, Bca                ,  57.6,       83.7, Aurangabad
+STU100    , Myra Deshmukh      ,  21, Male  , B.Sc               ,  70.8,       69.4, Aurangabad
+STU101    , Sneha Chavan       ,  21, Male  , Bcs                ,  75.0,       88.2, Mumbai
+STU102    , Rahul Sharma       ,  24, Female, B.Com              ,  85.2,       93.6, Aurangabad
+STU103    , Sai Reddy          ,  21, Female, B.Sc               ,  70.3,       71.7, Aurangabad
+STU104    , Siddharth Jadhav   ,  21, Female, B.Com              ,  77.2,       87.7, Kolhapur
+STU105    , Anika Verma        ,  24, Male  , B.Sc               ,  77.2,      100.0, Kolhapur
+STU106    , Saanvi Naik        ,  21, Female, B.Com              ,  70.3,       94.5, Solapur
+STU107    , Krishna More       ,  24, Other , Bba                ,  83.4,       81.6, Kolhapur
+STU108    , Myra More          ,  20, Male  , Bca                ,  65.6,       90.3, Latur
+STU109    , Ayaan Joshi        ,  20, Male  , B.Sc               ,  59.2,       79.4, Pune
+STU110    , Arjun Kulkarni     ,  19, Male  , Bcs                ,  63.2,       81.6, Aurangabad
+STU111    , Aditya Mane        ,  21, Male  , B.Sc               ,  70.3,       61.5, Solapur
+STU112    , Saanvi Patil       ,  19, Male  , B.Com              ,  79.6,       64.3, Thane
+STU113    , Sneha Sharma       ,  24, Other , B.Com              ,  63.4,       94.0, Solapur
+STU114    , Aarav Gupta        ,  20, Male  , B.Com              ,  70.9,       70.1, Kolhapur
+STU115    , Rohan Naik         ,  24, Other , Bcs                ,  60.0,       89.5, Solapur
+STU116    , Ayaan Joshi        ,  21, Male  , Bca                ,  70.3,       84.4, Nashik
+STU117    , Ananya Chavan      ,  21, Female, B.Com              ,  70.3,       74.8, Mumbai
+STU118    , Priya Naik         ,  18, Male  , B.Sc               ,  99.0,       89.0, Thane
+STU119    , Amit Sharma        ,  18, Other , B.Com              ,  41.6,       84.1, Mumbai
+STU120    , Om Khan            ,  19, Female, Bba                ,  60.7,       91.4, Nashik
+STU121    , Ananya Shinde      ,  21, Male  , Bba                ,  58.9,       80.7, Nashik
+STU122    , Krishna Mane       ,  21, Female, B.Com              ,  77.1,       91.5, Nanded
+STU123    , Rohan Naik         ,  18, Male  , Bcs                ,  53.2,       78.3, Pune
+STU124    , Neha Patil         ,  24, Female, Bcs                ,  63.4,       74.8, Aurangabad
+STU125    , Pooja Sharma       ,  22, Female, Bcs                ,  94.7,       86.5, Mumbai
+STU126    , Myra Jadhav        ,  22, Female, B.Com              ,  52.3,       92.1, Latur
+STU127    , Neha Gupta         ,  19, Other , B.Sc               ,  99.0,       93.4, Pune
+STU128    , Neha Pawar         ,  20, Female, B.Sc               ,  48.7,       76.7, Nanded
+STU129    , Siddharth Kadam    ,  22, Other , B.Com              ,  87.7,       74.2, Nashik
+STU130    , Sneha Shinde       ,  21, Other , Bcs                ,  76.2,       90.5, Pune
+STU131    , Sneha Kadam        ,  24, Other , B.Sc               ,  57.0,       81.3, Pune
+STU132    , Karan Patil        ,  20, Other , B.Com              ,  28.0,       70.7, Nagpur
+STU133    , Aditya Reddy       ,  23, Male  , Bca                ,  66.5,       68.3, Nashik
+STU134    , Pooja Singh        ,  18, Male  , Bba                ,  92.9,       66.3, Solapur
+STU135    , Sneha Kulkarni     ,  21, Female, B.Sc               ,  63.8,       83.4, Latur
+STU136    , Priya Naik         ,  24, Male  , B.Com              ,  90.2,       66.2, Nashik
+STU137    , Pooja Joshi        ,  20, Female, Bca                ,  86.3,       82.1, Latur
+STU138    , Tanvi Khan         ,  19, Male  , B.Sc               ,  56.3,       87.1, Thane
+STU139    , Amit Chavan        ,  20, Female, B.Com              ,  72.8,       75.4, Nagpur
+STU140    , Sai Singh          ,  19, Male  , Bba                ,  71.0,       77.8, Nagpur
+STU141    , Krishna Joshi      ,  22, Female, B.Sc               ,  71.6,       89.3, Aurangabad
+STU142    , Aditya More        ,  23, Male  , B.Com              ,  70.3,       68.4, Kolhapur
+STU143    , Neha More          ,  23, Male  , B.Com              ,  99.0,       60.5, Solapur
+STU144    , Karan Sharma       ,  18, Male  , Bcs                ,  67.9,       88.5, Nashik
+STU145    , Sneha More         ,  20, Other , B.Sc               ,  73.9,       75.2, Nagpur
+STU146    , Myra Naik          ,  22, Male  , B.Com              ,  67.1,       76.6, Kolhapur
+STU147    , Ananya Gupta       ,  23, Male  , Bba                ,  61.7,       91.3, Latur
+STU148    , Krishna More       ,  18, Other , Bcs                ,  75.0,       74.4, Nagpur
+STU149    , Vihaan Naik        ,  24, Other , Bcs                ,  82.6,       85.4, Aurangabad
+STU150    , Reyansh Singh      ,  20, Other , B.Sc               ,  81.4,       88.9, Kolhapur
+STU151    , Priya Kadam        ,  18, Female, Bba                ,  58.4,       75.8, Aurangabad
+STU152    , Diya Pawar         ,  20, Female, B.Sc               ,  80.5,       88.7, Mumbai
+STU153    , Krishna Patil      ,  18, Other , Bba                ,  69.7,       83.3, Mumbai
+STU154    , Rahul Singh        ,  18, Female, B.Sc               ,  87.9,       75.5, Latur
+STU155    , Myra Singh         ,  21, Male  , Bcs                ,  77.7,       79.8, Nanded
+STU156    , Krishna Singh      ,  18, Female, B.Com              ,  67.0,       94.1, Solapur
+STU157    , Aditya Patil       ,  19, Female, B.Sc               ,  81.6,       90.9, Latur
+STU158    , Aditya More        ,  18, Other , B.Com              ,  88.3,       82.2, Thane
+STU159    , Priya More         ,  24, Other , B.Com              ,  79.5,       78.6, Solapur
+STU160    , Siddharth Khan     ,  20, Other , B.Com              ,  74.5,       80.6, Latur
+STU161    , Riya Patil         ,  22, Other , Bca                ,  71.4,       88.5, Aurangabad
+STU162    , Rahul Shinde       ,  20, Other , Bca                ,  58.5,      100.0, Mumbai
+STU163    , Ayaan Pawar        ,  22, Female, Bcs                ,  55.9,       68.6, Nanded
+STU164    , Saanvi Khan        ,  23, Other , B.Com              ,  86.2,       90.7, Latur
+STU165    , Vivaan More        ,  20, Other , Bba                ,  78.7,       88.9, Solapur
+STU166    , Aditya More        ,  20, Other , B.Sc               ,  69.8,       72.1, Aurangabad
+STU167    , Saanvi Jadhav      ,  21, Female, Bcs                ,  71.1,       74.6, Latur
+STU168    , Pooja Kulkarni     ,  21, Female, Bcs                ,  83.7,       80.4, Latur
+STU169    , Priya Kadam        ,  21, Female, B.Com              ,  58.4,       78.5, Latur
+STU170    , Sneha Chavan       ,  20, Other , B.Sc               ,  75.8,       75.8, Solapur
+STU171    , Ira Deshmukh       ,  22, Female, B.Com              ,  58.5,       81.6, Nagpur
+STU172    , Priya Joshi        ,  18, Female, Bcs                ,  73.4,       76.4, Thane
+STU173    , Riya Sharma        ,  24, Other , Bba                ,  63.4,       84.6, Thane
+STU174    , Vivaan Pawar       ,  21, Other , B.Com              ,  49.7,       66.5, Latur
+STU175    , Sai Mane           ,  23, Male  , Bca                ,  59.9,       79.7, Solapur
+STU176    , Diya Mane          ,  21, Male  , Bca                ,  74.4,       98.2, Mumbai
+STU177    , Ananya Mane        ,  23, Male  , Bba                ,  82.0,       80.2, Nashik
+STU178    , Pooja Naik         ,  18, Male  , Bca                ,  69.7,       71.0, Nagpur
+STU179    , Krishna Verma      ,  18, Male  , B.Sc               ,  69.7,       78.8, Nanded
+STU180    , Amit Naik          ,  21, Male  , Bca                ,  74.5,       72.9, Aurangabad
+STU181    , Sara Gupta         ,  22, Male  , B.Com              ,  77.3,       98.9, Nanded
+STU182    , Reyansh Joshi      ,  22, Female, Bba                ,  68.5,       86.4, Solapur
+STU183    , Tanvi Singh        ,  18, Female, B.Sc               ,  79.7,       77.6, Aurangabad
+STU184    , Sneha Pawar        ,  20, Other , Bca                ,  73.1,       82.1, Kolhapur
+STU185    , Saanvi Deshmukh    ,  19, Female, B.Com              ,  70.3,       73.5, Pune
+STU186    , Rahul Kulkarni     ,  21, Other , Bba                ,  70.3,       87.5, Kolhapur
+STU187    , Sneha Joshi        ,  21, Male  , B.Com              ,  90.3,       81.6, Aurangabad
+STU188    , Ira Naik           ,  19, Male  , Bcs                ,  99.0,       73.6, Thane
+STU189    , Sara Kulkarni      ,  24, Female, Bba                ,  82.2,       84.0, Nashik
+STU190    , Ananya Reddy       ,  20, Female, Bba                ,  99.0,       73.1, Latur
+STU191    , Pooja Singh        ,  24, Female, B.Com              ,  58.2,       75.4, Kolhapur
+STU192    , Myra Gupta         ,  20, Other , B.Sc               ,  40.3,       76.2, Nashik
+STU193    , Ira Verma          ,  24, Female, Bcs                ,  59.4,       83.7, Thane
+STU194    , Aadhya More        ,  24, Male  , Bca                ,  74.8,      100.0, Nagpur
+STU195    , Rohan Singh        ,  23, Male  , B.Com              ,  83.3,       75.7, Mumbai
+STU196    , Myra Patil         ,  19, Other , B.Sc               ,  57.4,       87.4, Nagpur
+STU197    , Om Jadhav          ,  24, Male  , Bca                ,  70.3,      100.0, Kolhapur
+STU198    , Siddharth Khan     ,  18, Other , Bcs                ,  86.5,       76.8, Nashik
+STU199    , Om Kulkarni        ,  18, Male  , Bba                ,  46.0,       96.9, Nagpur
+STU200    , Priya Chavan       ,  23, Female, Bba                ,  68.4,       95.6, Kolhapur
+STU201    , Aadhya Verma       ,  23, Other , B.Com              ,  47.7,       75.4, Kolhapur
+STU202    , Vivaan Deshmukh    ,  19, Other , Bba                ,  70.1,       82.5, Aurangabad
+STU203    , Rohan Deshmukh     ,  21, Female, Bca                ,  63.7,       88.9, Solapur
+STU204    , Sai Kadam          ,  21, Female, Bba                ,  55.1,       80.4, Nanded
+STU205    , Ishaan Gupta       ,  20, Male  , Bcs                ,  71.7,       87.7, Aurangabad
+STU206    , Sara Mane          ,  22, Other , Bcs                ,  80.0,       69.6, Mumbai
+STU207    , Sai Deshmukh       ,  22, Male  , B.Sc               ,  48.5,       96.1, Aurangabad
+STU208    , Myra Kulkarni      ,  19, Male  , Bba                ,  74.7,       73.8, Solapur
+STU209    , Krishna Sharma     ,  24, Male  , Bba                ,  91.7,       83.3, Kolhapur
+STU210    , Sai Deshmukh       ,  21, Male  , B.Sc               ,  86.5,       82.7, Latur
+STU211    , Rahul Mane         ,  23, Male  , B.Com              ,  98.9,      100.0, Latur
+STU212    , Reyansh Chavan     ,  24, Male  , Bca                ,  70.3,       92.7, Aurangabad
+STU213    , Aadhya Gupta       ,  22, Male  , Bba                ,  79.0,       97.1, Nanded
+STU214    , Pooja Chavan       ,  20, Female, B.Sc               ,  56.5,       89.5, Nanded
+STU215    , Siddharth Singh    ,  24, Male  , Bcs                ,  84.8,       62.7, Thane
+STU216    , Karan Gupta        ,  19, Other , Bcs                ,  53.4,       59.6, Thane
+STU217    , Krishna Kulkarni   ,  23, Female, Bca                ,  66.2,       89.9, Latur
+STU218    , Karan Khan         ,  18, Other , Bba                ,  91.0,       82.8, Mumbai
+STU219    , Aditya Kadam       ,  21, Other , B.Com              ,  92.8,       66.8, Mumbai
+STU220    , Reyansh Kulkarni   ,  24, Other , Bba                ,  46.2,       81.4, Kolhapur
+STU221    , Sara Joshi         ,  24, Female, Bba                ,  75.4,       81.6, Solapur
+STU222    , Karan Kadam        ,  23, Male  , Bca                ,  70.3,       81.0, Solapur
+STU223    , Aditya Kulkarni    ,  24, Female, B.Com              ,  51.7,       89.4, Kolhapur
+STU224    , Diya Deshmukh      ,  24, Male  , Bca                ,  75.1,       71.7, Latur
+STU225    , Anika Jadhav       ,  21, Male  , Bba                ,  62.8,       70.3, Thane
+STU226    , Aadhya Gupta       ,  18, Other , Bcs                ,  69.1,       92.5, Solapur
+STU227    , Aarav Naik         ,  20, Other , Bcs                ,  56.2,       87.5, Pune
+STU228    , Rahul Khan         ,  23, Male  , B.Com              ,  70.3,       73.3, Pune
+STU229    , Arjun Patil        ,  18, Male  , B.Com              ,  68.5,       70.6, Pune
+STU230    , Vihaan More        ,  22, Female, B.Com              ,  62.2,       68.8, Solapur
+STU231    , Diya Naik          ,  21, Other , Bcs                ,  97.5,       82.4, Nashik
+STU232    , Rahul Jadhav       ,  24, Male  , B.Sc               ,  60.2,       84.4, Nashik
+STU233    , Krishna Patil      ,  23, Male  , Bcs                ,  68.4,       79.6, Solapur
+STU234    , Ira More           ,  24, Male  , Bca                ,  78.6,       90.3, Nagpur
+STU235    , Anika Gupta        ,  18, Male  , Bba                ,  62.6,       75.7, Aurangabad
+STU236    , Vihaan Khan        ,  18, Other , Bcs                ,  66.1,       56.7, Thane
+STU237    , Aarav Patil        ,  21, Male  , Bcs                ,  48.8,       97.0, Mumbai
+STU238    , Karan Shinde       ,  18, Other , Bcs                ,  93.0,       79.3, Thane
+STU239    , Reyansh More       ,  20, Female, B.Sc               ,  78.1,       85.4, Nanded
+STU240    , Krishna Kulkarni   ,  19, Other , Bba                ,  99.0,       94.3, Mumbai
+STU241    , Vihaan Sharma      ,  19, Female, Bba                ,  68.2,       71.5, Aurangabad
+STU242    , Riya Verma         ,  18, Female, Bba                ,  47.5,       84.2, Nanded
+STU243    , Arjun Mane         ,  22, Female, Bca                ,  59.4,       66.4, Solapur
+STU244    , Ira Gupta          ,  22, Other , Bca                ,  60.9,       70.1, Solapur
+STU245    , Sara More          ,  22, Female, B.Sc               ,  93.6,       81.6, Latur
+STU246    , Ira Sharma         ,  18, Male  , B.Com              ,  69.9,       98.3, Nashik
+STU247    , Amit Jadhav        ,  21, Other , B.Com              ,  71.1,       72.5, Pune
+STU248    , Tanvi Deshmukh     ,  20, Other , Bcs                ,  91.3,       87.9, Pune
+STU249    , Arjun Joshi        ,  22, Other , B.Sc               ,  55.5,       79.9, Kolhapur
+STU250    , Sneha Verma        ,  21, Other , B.Sc               ,  57.7,       66.8, Latur
