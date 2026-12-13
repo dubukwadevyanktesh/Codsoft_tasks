@@ -1,61 +1,32 @@
-# Task 2 - Exploratory Data Analysis (EDA)
+# Task 3 – Data Visualization Dashboard
 
-## Project
-Student Performance Analysis using Python.
+## Project overview
+This project demonstrates five visualizations (bar, line, pie, histogram and scatter plot), summary insights, and an interactive Streamlit dashboard with Region, Category and date filters.
 
-## Dataset note
-`student_performance.csv` contains 300 **synthetic demonstration records**.
-It was created because no company dataset was supplied. Do not describe it as
-real company/student data. Replace it with an authorized dataset if one is
-provided, keeping the expected column names or updating `main.py` accordingly.
+## Dataset note (important)
+The included `dataset/superstore_demo.csv` is a **synthetic educational demonstration dataset generated for this project**. It is not the official Tableau Sample Superstore file and does not represent real company transactions. If your assignment specifically requires a provided/official dataset, replace this CSV with that file after checking that it has the required columns.
 
-## Requirements
-- Python 3.9 or later
-- pandas
-- numpy
-- matplotlib
-- seaborn
+Expected columns: `Order ID`, `Order Date`, `Region`, `Segment`, `Category`, `Sub-Category`, `Quantity`, `Sales`, `Discount`, `Profit`.
 
-## Run on Windows (Command Prompt)
-1. Extract this ZIP file.
-2. Open the extracted `Task_2_EDA_Student_Performance` folder.
-3. Click the folder address bar, type `cmd`, and press Enter.
-4. Run:
+## Setup in VS Code (Windows)
+1. Extract this ZIP.
+2. Open the extracted `Task_3_Data_Visualization` folder in VS Code.
+3. Open Terminal → New Terminal.
+4. Install libraries:
+   `pip install -r requirements.txt`
+5. Generate static charts:
+   `python main.py`
+6. Start the dashboard:
+   `streamlit run app.py`
+7. Open the local URL shown in the terminal (usually http://localhost:8501).
 
-```bash
-py -m pip install -r requirements.txt
-py main.py
-```
+## Project files
+- `main.py`: creates five PNG charts and `charts/insights.txt`.
+- `app.py`: interactive Streamlit dashboard.
+- `dataset/superstore_demo.csv`: included synthetic sample data.
+- `charts/`: generated chart outputs (created by running main.py).
+- `Task3_Report.pdf`: project summary and instructions.
 
-If `py` is not recognized, try:
-
-```bash
-python -m pip install -r requirements.txt
-python main.py
-```
-
-## Output
-The script creates an `output` folder containing:
-- descriptive_statistics.csv
-- missing_values.csv
-- outlier_analysis.csv
-- EDA_Summary_Report.txt
-- final_score_distribution.png
-- average_score_by_department.png
-- attendance_vs_final_score.png
-- correlation_heatmap.png
-- score_boxplot.png
-
-## What the analysis does
-1. Loads the CSV dataset with Pandas.
-2. Displays dataset dimensions, data types, and sample records.
-3. Calculates descriptive statistics (count, mean, standard deviation,
-   quartiles, median, and mode).
-4. Counts missing values and their percentages.
-5. Detects potential numerical outliers with the IQR method.
-6. Creates five visualizations.
-7. Writes a short summary report with calculated findings.
-
-## Important
-Outliers are flagged for investigation; they are not automatically deleted.
-Missing values are reported; they are not automatically filled or removed.
+## Troubleshooting
+- If `streamlit` is not recognized, run `python -m streamlit run app.py`.
+- If installation fails, check internet access and Python version (Python 3.10+ recommended).

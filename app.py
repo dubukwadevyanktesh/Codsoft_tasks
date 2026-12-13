@@ -1,106 +1,92 @@
-import streamlit as st
-import pandas as pd
+"""
+Interactive Streamlit dashboard.
+Run from this folder: streamlit run app.py
+"""
 from pathlib import Path
-import io
+import pandas as pd
+import plotly.express as px
+import streamlit as st
 
-st.set_page_config(page_title="Student Analytics & Data Cleaning", page_icon="📊", layout="wide")
-ROOT=Path(__file__).parent
-DATA_FILE=ROOT/"students.csv"
-OUTPUT_FILE=ROOT/"cleaned_students.csv"
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT / "dataset" / "superstore_demo.csv"
 
+st.set_page_config(page_title="Superstore Sales Dashboard", page_icon="📊", layout="wide")
 st.markdown("""
 <style>
-.stApp{background:#f4f7fb}.block-container{padding-top:1.4rem}
-h1{color:#172554;font-weight:800}
-div[data-testid="stMetric"]{background:white;padding:16px;border:1px solid #e2e8f0;border-radius:14px}
-</style>""",unsafe_allow_html=True)
+.main {background-color:#f5f7fb;}
+[data-testid="stMetric"] {background:#ffffff;padding:16px;border-radius:12px;border:1px solid #e6eaf2;}
+.block-container {padding-top:1.6rem;}
+</style>
+""", unsafe_allow_html=True)
 
-def clean_data(raw):
-    data=raw.copy()
-    for col in ["Name","City","Course","Gender"]:
-        data[col]=data[col].astype("string").str.strip().str.title()
-    for col in ["Age","Marks","Attendance"]:
-        data[col]=pd.to_numeric(data[col],errors="coerce")
-    for col in ["Age","Marks","Attendance"]:
-        if data[col].isna().any():
-            fill_value=data[col].median() if col=="Age" else data[col].mean()
-            data[col]=data[col].fillna(fill_value)
-    data=data.drop_duplicates()
-    data["Age"]=data["Age"].round().astype(int)
-    for col in ["Marks","Attendance"]: data[col]=data[col].round(1)
-    return data
+@st.cache_data
+def load_data():
+    d = pd.read_csv(DATA, parse_dates=["Order Date"])
+    d["Year-Month"] = d["Order Date"].dt.to_period("M").astype(str)
+    return d
 
-st.sidebar.title("📊 Student Analytics")
-st.sidebar.caption("Synthetic demo dataset • 250 students + 8 duplicate rows")
-page=st.sidebar.radio("Navigation",["Dashboard","Original Dataset","Cleaned Dataset","Cleaning Report"])
-st.sidebar.divider()
-st.sidebar.info("Python • Pandas • Streamlit\n\nSynthetic demonstration data")
+df = load_data()
+st.title("📊 Superstore Sales & Profit Dashboard")
+st.caption("Interactive data visualization | Included dataset is synthetic demo data for learning.")
 
-if not DATA_FILE.exists():
-    st.error("students.csv was not found. Keep it beside app.py."); st.stop()
-raw_df=pd.read_csv(DATA_FILE)
-clean_df=clean_data(raw_df)
-clean_df.to_csv(OUTPUT_FILE,index=False)
-missing_before=int(raw_df.isna().sum().sum())
-duplicates=int(raw_df.duplicated().sum())
-missing_after=int(clean_df.isna().sum().sum())
+with st.sidebar:
+    st.header("Dashboard Filters")
+    regions = st.multiselect("Region", sorted(df["Region"].unique()), default=sorted(df["Region"].unique()))
+    categories = st.multiselect("Category", sorted(df["Category"].unique()), default=sorted(df["Category"].unique()))
+    min_date, max_date = df["Order Date"].min().date(), df["Order Date"].max().date()
+    date_range = st.date_input("Order date range", value=(min_date, max_date), min_value=min_date, max_value=max_date)
+    if len(date_range) == 2:
+        start_date, end_date = date_range
+    else:
+        start_date, end_date = min_date, max_date
 
-st.title("Student Data Cleaning & Analytics")
-st.caption("Explore student records, identify data-quality issues and review cleaned data.")
-st.warning("Synthetic demo dataset: these are generated sample records, not real student data or company-provided data.")
+filtered = df[
+    df["Region"].isin(regions) &
+    df["Category"].isin(categories) &
+    df["Order Date"].dt.date.between(start_date, end_date)
+]
+if filtered.empty:
+    st.warning("No records match these filters. Please widen your selection.")
+    st.stop()
 
-if page=="Dashboard":
-    a,b,c,d,e=st.columns(5)
-    a.metric("Rows Loaded",f"{len(raw_df):,}")
-    b.metric("Unique Records",f"{len(clean_df):,}")
-    c.metric("Duplicates Found",f"{duplicates:,}")
-    d.metric("Missing Cells",f"{missing_before:,}")
-    e.metric("Average Marks",f"{clean_df['Marks'].mean():.1f}")
-    st.subheader("Student records preview")
-    st.dataframe(clean_df.head(15),use_container_width=True,hide_index=True)
-    left,right=st.columns(2)
-    with left:
-        st.subheader("Students by course"); st.bar_chart(clean_df["Course"].value_counts())
-    with right:
-        st.subheader("Average marks by city"); st.bar_chart(clean_df.groupby("City")["Marks"].mean().sort_values(ascending=False))
-    st.subheader("Marks distribution"); st.line_chart(clean_df["Marks"].sort_values().reset_index(drop=True))
-elif page=="Original Dataset":
-    st.subheader("Original Dataset")
-    st.caption("Contains intentionally introduced data-quality issues for demonstrating cleaning.")
-    st.dataframe(raw_df,use_container_width=True,hide_index=True)
-    st.subheader("Missing values by column")
-    st.dataframe(raw_df.isna().sum().rename("Missing Values").to_frame(),use_container_width=True)
-    st.subheader("Duplicate rows")
-    st.dataframe(raw_df[raw_df.duplicated(keep=False)],use_container_width=True,hide_index=True)
-elif page=="Cleaned Dataset":
-    st.subheader("Cleaned Dataset")
-    search=st.text_input("Search by student name, ID or city")
-    options=["All"]+sorted(clean_df["Course"].dropna().unique().tolist())
-    course=st.selectbox("Filter by course",options)
-    view=clean_df.copy()
-    if search:
-        mask=view.astype(str).apply(lambda col: col.str.contains(search,case=False,na=False)).any(axis=1)
-        view=view[mask]
-    if course!="All": view=view[view["Course"]==course]
-    st.caption(f"Showing {len(view)} record(s)")
-    st.dataframe(view,use_container_width=True,hide_index=True)
-    st.download_button("⬇ Download cleaned CSV",clean_df.to_csv(index=False).encode("utf-8"),"cleaned_students.csv","text/csv")
-    excel=io.BytesIO()
-    with pd.ExcelWriter(excel,engine="openpyxl") as writer: clean_df.to_excel(writer,index=False,sheet_name="Cleaned Students")
-    st.download_button("⬇ Download cleaned Excel",excel.getvalue(),"cleaned_students.xlsx","application/vnd.openxmlformats-officedocument.spreadsheetml.sheet")
-elif page=="Cleaning Report":
-    st.subheader("Data Quality Report")
-    report=pd.DataFrame({"Column":raw_df.columns,
-        "Missing Before":[int(raw_df[col].isna().sum()) for col in raw_df.columns],
-        "Missing After":[int(clean_df[col].isna().sum()) for col in raw_df.columns]})
-    st.dataframe(report,use_container_width=True,hide_index=True)
-    x,y,z=st.columns(3)
-    x.metric("Duplicate rows removed",duplicates); y.metric("Missing cells before",missing_before); z.metric("Missing cells after",missing_after)
-    st.markdown("**Cleaning steps performed**")
-    for item in ["Standardized text fields by trimming spaces and applying title case.",
-                 "Converted Age, Marks and Attendance to numeric values; invalid text became missing.",
-                 "Filled missing Age with the median; Marks and Attendance with their mean.",
-                 "Removed exact duplicate rows.",
-                 "Rounded Age to whole years and Marks/Attendance to one decimal place.",
-                 "Saved cleaned output as cleaned_students.csv."]:
-        st.write("• "+item)
+sales = filtered["Sales"].sum()
+profit = filtered["Profit"].sum()
+orders = filtered["Order ID"].nunique()
+qty = filtered["Quantity"].sum()
+m1,m2,m3,m4 = st.columns(4)
+m1.metric("Total Sales", f"${sales:,.0f}")
+m2.metric("Total Profit", f"${profit:,.0f}")
+m3.metric("Total Orders", f"{orders:,}")
+m4.metric("Units Sold", f"{qty:,}")
+
+st.divider()
+left, right = st.columns(2)
+with left:
+    bar = filtered.groupby("Category", as_index=False)["Sales"].sum().sort_values("Sales", ascending=False)
+    st.plotly_chart(px.bar(bar, x="Category", y="Sales", color="Category", title="Sales by Category", text_auto=".2s"), use_container_width=True)
+with right:
+    monthly = filtered.set_index("Order Date").resample("MS")["Sales"].sum().reset_index()
+    st.plotly_chart(px.line(monthly, x="Order Date", y="Sales", markers=True, title="Monthly Sales Trend"), use_container_width=True)
+
+left, right = st.columns(2)
+with left:
+    region = filtered.groupby("Region", as_index=False)["Sales"].sum()
+    st.plotly_chart(px.pie(region, names="Region", values="Sales", hole=.42, title="Sales Share by Region"), use_container_width=True)
+with right:
+    st.plotly_chart(px.histogram(filtered, x="Sales", nbins=30, marginal="box", title="Order-Line Sales Distribution"), use_container_width=True)
+
+st.plotly_chart(px.scatter(filtered, x="Sales", y="Profit", color="Category", size="Quantity",
+                           hover_data=["Region","Sub-Category","Order Date"],
+                           title="Sales vs Profit"), use_container_width=True)
+
+st.subheader("Key Business Insights")
+c1,c2,c3 = st.columns(3)
+c1.info(f"Top sales category: **{filtered.groupby('Category')['Sales'].sum().idxmax()}**")
+c2.info(f"Top profit region: **{filtered.groupby('Region')['Profit'].sum().idxmax()}**")
+peak = filtered.set_index("Order Date").resample("MS")["Sales"].sum()
+c3.info(f"Peak sales month: **{peak.idxmax():%B %Y}**")
+
+with st.expander("View filtered data"):
+    st.dataframe(filtered, use_container_width=True, hide_index=True)
+    st.download_button("Download filtered CSV", filtered.to_csv(index=False).encode("utf-8"),
+                       file_name="filtered_superstore_data.csv", mime="text/csv")
